@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details - 7T</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0b1220] text-white">
+
+<!-- Navbar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1220]/80 backdrop-blur border-b border-white/10">
+
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+    <!-- Logo -->
+    <a href="index.html"
+       class="text-3xl font-bold tracking-widest">
+
+      <span class="text-purple-400">7</span><span class="text-blue-400">T</span>
+
+    </a>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-8 text-gray-300">
+
+      <a href="index.html"
+         class="hover:text-white transition">
+
+        الرئيسية
+
+      </a>
+
+      <a href="products.html"
+         class="hover:text-white transition">
+
+        المنتجات
+
+      </a>
+
+      <a href="#about"
+         class="hover:text-white transition">
+
+        من نحن
+
+      </a>
+
+      <a href="#contact"
+         class="hover:text-white transition">
+
+        تواصل
+
+      </a>
+
+    </nav>
+
+    <!-- Button -->
+    <a href="https://wa.me/201000000000"
+       class="hidden md:block bg-gradient-to-r from-purple-500 to-blue-500 px-5 py-2 rounded-xl hover:scale-105 transition">
+
+      اطلب الآن
+
+    </a>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn"
+            class="md:hidden text-3xl text-white">
+
+      ☰
+
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden md:hidden flex flex-col gap-4 px-6 pb-4 text-gray-300 bg-[#0b1220]/95">
+
+    <a href="index.html" class="hover:text-white">
+      الرئيسية
+    </a>
+
+    <a href="products.html" class="hover:text-white">
+      المنتجات
+    </a>
+
+    <a href="#about" class="hover:text-white">
+      من نحن
+    </a>
+
+    <a href="#contact" class="hover:text-white">
+      تواصل
+    </a>
+
+    <a href="https://wa.me/201000000000"
+       class="bg-gradient-to-r from-purple-500 to-blue-500 px-4 py-2 rounded-xl text-center">
+
+      اطلب الآن
+
+    </a>
+
+  </div>
+
+</header>
+
+<!-- Product Details -->
+<section class="max-w-7xl mx-auto py-20 px-4 grid md:grid-cols-2 gap-12 items-center">
+
+  <!-- Image -->
+  <img
+    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+    class="rounded-3xl shadow-2xl"
+  />
+
+  <!-- Info -->
+  <div>
+
+    <h1 class="text-5xl font-bold mb-6">
+      Nike Air Max
+    </h1>
+
+    <p class="text-gray-400 leading-relaxed mb-8">
+      كوتشي رياضي عصري بخامات عالية الجودة وراحة ممتازة للاستخدام اليومي.
+    </p>
+
+    <div class="mb-6">
+
+      <label class="block mb-2 text-lg">
+        اختر المقاس
+      </label>
+
+      <select id="size"
+              class="w-full bg-white/10 border border-white/10 p-4 rounded-xl">
+
+        <option>40</option>
+        <option>41</option>
+        <option>42</option>
+        <option>43</option>
+
+      </select>
+
+    </div>
+
+    <div class="mb-8">
+
+      <label class="block mb-2 text-lg">
+        اختر اللون
+      </label>
+
+      <select id="color"
+              class="w-full bg-white/10 border border-white/10 p-4 rounded-xl">
+
+        <option>أسود</option>
+        <option>أبيض</option>
+        <option>أزرق</option>
+
+      </select>
+
+    </div>
+
+    <button onclick="orderNow()"
+            class="w-full bg-gradient-to-r from-green-400 to-green-600 py-4 rounded-2xl text-xl font-bold hover:scale-105 transition">
+
+      تأكيد الطلب عبر واتساب
+
+    </button>
+
+  </div>
+
+</section>
+
+<script>
+
+function orderNow() {
+
+  const size = document.getElementById("size").value;
+  const color = document.getElementById("color").value;
+
+  const message =
+`مرحبا، أريد طلب المنتج:
+
+👟 Nike Air Max
+📏 المقاس: ${size}
+🎨 اللون: ${color}`;
+
+  const whatsappURL =
+`https://wa.me/201000000000?text=${encodeURIComponent(message)}`;
+
+  window.open(whatsappURL, "_blank");
+}
+
+</script>
+
+</body>
+</html>

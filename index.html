@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>7T Sneakers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0b1220] text-white">
+
+<!-- Navbar -->
+<header class="fixed top-0 w-full z-50 bg-[#0b1220]/80 backdrop-blur border-b border-white/10">
+
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+
+    <!-- Logo -->
+    <a href="index.html"
+       class="text-3xl font-bold tracking-widest">
+
+      <span class="text-purple-400">7</span><span class="text-blue-400">T</span>
+
+    </a>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-8 text-gray-300">
+
+      <a href="index.html"
+         class="hover:text-white transition">
+
+        الرئيسية
+
+      </a>
+
+      <a href="products.html"
+         class="hover:text-white transition">
+
+        المنتجات
+
+      </a>
+
+      <a href="#about"
+         class="hover:text-white transition">
+
+        من نحن
+
+      </a>
+
+      <a href="#contact"
+         class="hover:text-white transition">
+
+        تواصل
+
+      </a>
+
+    </nav>
+
+    <!-- Button -->
+    <a href="https://wa.me/201000000000"
+       class="hidden md:block bg-gradient-to-r from-purple-500 to-blue-500 px-5 py-2 rounded-xl hover:scale-105 transition">
+
+      اطلب الآن
+
+    </a>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn"
+            class="md:hidden text-3xl text-white">
+
+      ☰
+
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden md:hidden flex flex-col gap-4 px-6 pb-4 text-gray-300 bg-[#0b1220]/95">
+
+    <a href="index.html" class="hover:text-white">
+      الرئيسية
+    </a>
+
+    <a href="products.html" class="hover:text-white">
+      المنتجات
+    </a>
+
+    <a href="#about" class="hover:text-white">
+      من نحن
+    </a>
+
+    <a href="#contact" class="hover:text-white">
+      تواصل
+    </a>
+
+    <a href="https://wa.me/201000000000"
+       class="bg-gradient-to-r from-purple-500 to-blue-500 px-4 py-2 rounded-xl text-center">
+
+      اطلب الآن
+
+    </a>
+
+  </div>
+
+</header>
+
+<!-- Hero -->
+<section class="pt-40 pb-24">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center px-4">
+
+    <div>
+
+      <h1 class="text-5xl font-bold leading-tight">
+        اكتشف أحدث موديلات الكوتشي
+      </h1>
+
+      <p class="text-gray-400 mt-6 leading-relaxed">
+        أفضل تصميمات Sneakers بجودة عالية وراحة ممتازة.
+      </p>
+
+      <a href="products.html"
+         class="inline-block mt-8 bg-gradient-to-r from-purple-500 to-blue-500 px-6 py-3 rounded-xl">
+
+        تسوق الآن
+
+      </a>
+
+    </div>
+
+    <img
+      src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+      class="rounded-3xl shadow-2xl"
+    />
+
+  </div>
+
+</section>
+
+
+<script>
+function orderNow() {
+
+  const size = document.getElementById("size").value;
+  const color = document.getElementById("color").value;
+
+  const message =
+`مرحبا، أريد طلب المنتج:
+
+👟 Nike Air Max
+📏 المقاس: ${size}
+🎨 اللون: ${color}`;
+
+  const whatsappURL =
+`https://wa.me/01122587079?text=${encodeURIComponent(message)}`;
+
+  window.open(whatsappURL, "_blank");
+}
+</script>
+
+</body>
+</html>
